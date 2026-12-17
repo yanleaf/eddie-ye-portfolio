@@ -3,9 +3,23 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://eddie-ye-portfolio.vercel.app"),
   title: "Eddie Ye 葉宗諺｜資深 UI/UX 產品設計師",
   description:
     "十五年以上 UI/UX 經驗，HTC 九年九個月。App、Web、營運後台與 Design System——把複雜的系統，做成好懂的產品。",
+  openGraph: {
+    title: "Eddie Ye 葉宗諺｜資深 UI/UX 產品設計師",
+    description:
+      "把複雜的系統，做成好懂的產品。十五年以上 UI/UX 經驗，HTC 九年九個月。",
+    type: "website",
+    locale: "zh_TW",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Eddie Ye 葉宗諺｜資深 UI/UX 產品設計師",
+    description:
+      "把複雜的系統，做成好懂的產品。十五年以上 UI/UX 經驗，HTC 九年九個月。",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
