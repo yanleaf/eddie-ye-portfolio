@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import TrackView from "./track-view";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="zh-Hant">
       <body>
+        <TrackView />
         <header className="site-header">
           <Link href="/" className="brand">
             Eddie Ye <span>葉宗諺</span>
