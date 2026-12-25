@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import TrackView from "./track-view";
+import SiteHeader from "./site-header";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -28,18 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="zh-Hant">
       <body>
         <TrackView />
-        <header className="site-header">
-          <Link href="/" className="brand">
-            Eddie Ye <span>葉宗諺</span>
-          </Link>
-          <nav className="site-nav" aria-label="主選單">
-            <a href="/#work"><span className="nav-en">Work</span>案例</a>
-            <a href="/#skills"><span className="nav-en">Skills</span>技能</a>
-            <a href="/#experience"><span className="nav-en">Experience</span>經歷</a>
-            <a href="/#about"><span className="nav-en">About</span>關於我</a>
-          </nav>
-          <p className="header-meta">Xizhi, Taiwan</p>
-        </header>
+        <SiteHeader />
         <main>{children}</main>
         <footer className="site-footer">
           <p className="footer-eyebrow">Open for senior UI/UX &amp; product design roles</p>
