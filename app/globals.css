@@ -61,6 +61,7 @@ li { list-style: none; }
 .site-nav { display: flex; gap: clamp(16px, 3vw, 40px); font-size: 15px; }
 .site-nav a { color: var(--muted); transition: color .2s; }
 .site-nav a:hover { color: var(--accent); }
+.nav-en { margin-right: 6px; }
 .header-meta { font-size: 14px; color: var(--muted); }
 
 /* Hero */
@@ -237,7 +238,10 @@ li { list-style: none; }
 @media (max-width: 860px) {
   body { font-size: 16px; }
   .header-meta { display: none; }
-  .site-nav { gap: 16px; font-size: 14px; }
+  .site-nav { gap: 18px; font-size: 15px; }
+  .nav-en { display: none; }
+  .brand span { display: none; }
+  .site-header { padding: 14px var(--pad); }
   .hero-meta, .project-meta { grid-template-columns: 1fr 1fr; }
   .hero-intro, .section-head, .about-grid, .project-columns { grid-template-columns: 1fr; }
   .section-head p { justify-self: start; }

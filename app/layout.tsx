@@ -33,10 +33,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             Eddie Ye <span>葉宗諺</span>
           </Link>
           <nav className="site-nav" aria-label="主選單">
-            <a href="/#work">Work 案例</a>
-            <a href="/#skills">Skills 技能</a>
-            <a href="/#experience">Experience 經歷</a>
-            <a href="/#about">About 關於我</a>
+            <a href="/#work"><span className="nav-en">Work</span>案例</a>
+            <a href="/#skills"><span className="nav-en">Skills</span>技能</a>
+            <a href="/#experience"><span className="nav-en">Experience</span>經歷</a>
+            <a href="/#about"><span className="nav-en">About</span>關於我</a>
           </nav>
           <p className="header-meta">Xizhi, Taiwan</p>
         </header>
