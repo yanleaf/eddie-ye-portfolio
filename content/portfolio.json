@@ -406,21 +406,21 @@
     },
     {
       "challenge": "時間型提醒的問題是時機不對：提醒響的時候人不在現場，到了現場又忘了。地點型提醒要解決信任感（選的地點到底對不對）、打擾感（不要一直定位耗電）和收尾（做完了要能確認、然後停止追蹤）。",
-      "cover": "/images/todo-cover.png",
+      "cover": "/images/todo-real-label.jpg",
       "gallery": [
         {
-          "caption": "原型畫面示意：首頁只有搜尋框和全螢幕地圖，待辦以編號標籤綁在地點上，自己的位置和距離同時看得見。地點為示意。",
-          "src": "/images/todo-home.png",
+          "caption": "網頁版實際畫面：首頁只有搜尋框和全螢幕地圖，自己的位置在地圖上看得見。",
+          "src": "/images/todo-real-home.jpg",
           "wide": true
         },
         {
-          "caption": "原型畫面示意：點地圖後編輯窗升起，圖釘保持可見，拖桿可以把編輯窗滑下來用完整地圖。地點為示意。",
-          "src": "/images/todo-editor.png",
+          "caption": "網頁版實際畫面：點地圖後編輯窗升起，事項、日期、地點名稱、到達／離開與提醒範圍一次填完，拖桿可以把編輯窗滑下來。",
+          "src": "/images/todo-real-editor.jpg",
           "wide": true
         },
         {
-          "caption": "原型畫面示意：到達通知有「確認完成」和「等一下」，確認後停止監看並釋放定位。",
-          "src": "/images/todo-notification.png",
+          "caption": "網頁版實際畫面：新增後待辦以編號標籤綁在地圖地點上，清單數量同步顯示在右上角。",
+          "src": "/images/todo-real-label.jpg",
           "wide": true
         }
       ],
