@@ -62,40 +62,40 @@
       "cover": "/images/goseat-redesign-cover-v2.png",
       "gallery": [
         {
-          "src": "/images/goseat-features-board.png",
           "caption": "跟別人不一樣的地方：座位視角預覽、心情選片、人潮預測、同行分帳、遲到救援——每個功能解決一個競品沒處理的不方便。",
+          "src": "/images/goseat-features-board.png",
           "wide": true
         },
         {
-          "src": "/images/goseat-mockup-phones-real.png",
           "caption": "Mockup：心情選片、座位視角預覽、會員中心——差異化功能在手機上的完整體驗。",
+          "src": "/images/goseat-mockup-phones-real.png",
           "wide": true
         },
         {
-          "src": "/images/goseat-mockup-admin-real.png",
           "caption": "Mockup：營運後台——排片、座位庫存、訂單與報表，人潮預警主動提醒加派人力。",
+          "src": "/images/goseat-mockup-admin-real.png",
           "wide": true
         },
         {
-          "src": "/images/goseat-admin-handoff-v4.png",
           "caption": "Figma 交接說明（Handoff）：營運後台總覽與座位庫存，附給工程師的實作規格——鎖位、併發控制、排程衝突檢查、訂單狀態機。",
+          "src": "/images/goseat-admin-handoff-v4.png",
           "wide": true
         },
         {
-          "src": "/images/goseat-figma-flow-v2.png",
-          "caption": "Figma 工作畫面：主購票流程（選片 → 場次 → 選位 → 結帳 → 票夾）與退票、售完候補等次要流程，含規則註解。"
+          "caption": "Figma 工作畫面：主購票流程（選片 → 場次 → 選位 → 結帳 → 票夾）與退票、售完候補等次要流程，含規則註解。",
+          "src": "/images/goseat-figma-flow-v2.png"
         },
         {
-          "src": "/images/goseat-figma-components-v2.png",
-          "caption": "Figma 元件庫與 Design Tokens：Button、Chip、Seat、Showtime Card、Input 等元件狀態，以及色彩、字級、間距規範。"
+          "caption": "Figma 元件庫與 Design Tokens：Button、Chip、Seat、Showtime Card、Input 等元件狀態，以及色彩、字級、間距規範。",
+          "src": "/images/goseat-figma-components-v2.png"
         },
         {
-          "src": "/images/goseat-redesign-seat-v2.png",
-          "caption": "回顧重製（2026）：選位——推薦座位、已選、已售狀態一眼分明"
+          "caption": "回顧重製（2026）：選位——推薦座位、已選、已售狀態一眼分明",
+          "src": "/images/goseat-redesign-seat-v2.png"
         },
         {
-          "src": "/images/goseat-redesign-ticket-v2.png",
-          "caption": "回顧重製（2026）：票夾——日期、時間、座位與入場碼集中一張卡"
+          "caption": "回顧重製（2026）：票夾——日期、時間、座位與入場碼集中一張卡",
+          "src": "/images/goseat-redesign-ticket-v2.png"
         }
       ],
       "index": "01",
@@ -110,6 +110,7 @@
         "遲到救援：票夾直接告訴你預告片緩衝時間、正片實際開始時刻；真的趕不上，提示最近的下一場並保留你的座位偏好換場，而不是讓票直接作廢。",
         "基礎流程一樣做滿：選片 → 場次 → 選位 → 結帳 → 票夾，推薦座位、保留 10 分鐘、退票狀態都完整可操作。"
       ],
+      "retrospective": "2026 年我把這個案子拿回來重製了一次。原版的問題很清楚：高飽和紫色漸層鋪滿每個畫面、黃色按鈕和粉紅座位互相搶，資訊層級被顏色吃掉，看起來像幾年前的範本。重製版拿掉漸層，改成深色影院感，琥珀色只用在最重要的動作和已選狀態；選位畫面加上推薦座位與保留時間，票夾把日期、時間、座位和入場碼收進同一張卡。下一步是把完整流程在 Figma 裡做完，找人實際走一遍選位到付款，記錄他們在哪一步猶豫，再回頭改流程——重製不是畫漂亮圖，是驗證判斷對不對。",
       "role": "全部自己來：產品方向、App 架構、資訊流程與功能頁面、品牌視覺（色彩、字體、按鈕系統）、首頁、選片、選位、付款、個人頁、票夾等所有介面，以及互動模式與 Prototype。",
       "slug": "go-seat",
       "subtitle": "心情選片、人潮預測、座位視角預覽（自發 side project）",
@@ -121,58 +122,57 @@
         "人潮預測"
       ],
       "title": "GO SEAT 購票 App",
-      "tools": "Figma · Photoshop · Illustrator",
-      "retrospective": "2026 年我把這個案子拿回來重製了一次。原版的問題很清楚：高飽和紫色漸層鋪滿每個畫面、黃色按鈕和粉紅座位互相搶，資訊層級被顏色吃掉，看起來像幾年前的範本。重製版拿掉漸層，改成深色影院感，琥珀色只用在最重要的動作和已選狀態；選位畫面加上推薦座位與保留時間，票夾把日期、時間、座位和入場碼收進同一張卡。下一步是把完整流程在 Figma 裡做完，找人實際走一遍選位到付款，記錄他們在哪一步猶豫，再回頭改流程——重製不是畫漂亮圖，是驗證判斷對不對。"
+      "tools": "Figma · Photoshop · Illustrator"
     },
     {
       "challenge": "一開始拿到的只有專案負責人的粗略大綱，需求邊做邊長，規格隨時會變。而且門市員工不是工程師，系統功能再強，現場忙起來用不順，就是設計的問題，不是員工的問題。",
       "cover": "/images/arcade-banner.jpg",
       "gallery": [
         {
-          "src": "/images/arcade-overview.jpg",
           "caption": "Viveport Arcade（VIVELAND）營運後台總覽：遊戲庫、設定與部署的視覺系統。",
+          "src": "/images/arcade-overview.jpg",
           "wide": true
         },
         {
-          "src": "/images/arcade-dashboard.jpg",
           "caption": "Dashboard 狀態設計：房間可用、預約、維護中等狀態一目了然。",
+          "src": "/images/arcade-dashboard.jpg",
           "wide": true
         },
         {
-          "src": "/images/arcade-wireframe.jpg",
-          "caption": "Wireframe：Dashboard、可用房間、Settings 與遊戲設定，先用低保真確認流程。"
+          "caption": "Wireframe：Dashboard、可用房間、Settings 與遊戲設定，先用低保真確認流程。",
+          "src": "/images/arcade-wireframe.jpg"
         },
         {
-          "src": "/images/arcade-sitemap.jpg",
-          "caption": "資訊架構：Lobby、Library、Deploy、Room 與 Settings 的功能地圖。"
+          "caption": "資訊架構：Lobby、Library、Deploy、Room 與 Settings 的功能地圖。",
+          "src": "/images/arcade-sitemap.jpg"
         },
         {
-          "src": "/images/arcade-games.jpg",
-          "caption": "Games 內容庫：店家挑選與下載 VR 遊戲到本地機台。"
+          "caption": "Games 內容庫：店家挑選與下載 VR 遊戲到本地機台。",
+          "src": "/images/arcade-games.jpg"
         },
         {
-          "src": "/images/arcade-deploy.jpg",
           "caption": "Deploy 部署：把遊戲批次派送到指定的遊戲房間。",
+          "src": "/images/arcade-deploy.jpg",
           "wide": true
         },
         {
-          "src": "/images/arcade-room.jpg",
           "caption": "Room Manage：管理每個房間啟用與停用的遊戲。",
+          "src": "/images/arcade-room.jpg",
           "wide": true
         },
         {
-          "src": "/images/arcade-settings-server.jpg",
           "caption": "Settings：Network Server 同步間隔設定。",
+          "src": "/images/arcade-settings-server.jpg",
           "wide": true
         },
         {
-          "src": "/images/arcade-settings-client.jpg",
           "caption": "Settings：Network Client 機台連線狀態與收費回合管理。",
+          "src": "/images/arcade-settings-client.jpg",
           "wide": true
         },
         {
-          "src": "/images/arcade-desk.jpg",
-          "caption": "實際部署環境：店家櫃檯電腦上的營運後台。"
+          "caption": "實際部署環境：店家櫃檯電腦上的營運後台。",
+          "src": "/images/arcade-desk.jpg"
         }
       ],
       "index": "02",
@@ -185,6 +185,7 @@
         "元件行為先定義清楚：選取、移除、同步等操作的狀態邏輯寫進規格，工程師不用猜。",
         "切版交付後雙系統實測，確認不同環境下介面都正常。"
       ],
+      "retrospective": "如果重做一次，我會先把權限矩陣和元件狀態整理成完整的 Design System 文件，再開始畫畫面；也會先去門市觀察員工實際操作部署流程，用現場的卡點決定資訊優先級，而不是用會議室的想像。",
       "role": "負責所有軟體規格、使用者體驗設計與介面素材，規劃店面數位內容管理軟體的 UX Flow 與 UI Assets。我也實際參與三創 VIVELAND 店面規劃和視覺布置，所以知道這套系統在現場是怎麼被使用的。",
       "slug": "viveport-arcade",
       "subtitle": "內容管理、權限、數據報表、模組化元件",
@@ -196,8 +197,7 @@
         "切版交付"
       ],
       "title": "Viveport Arcade 營運後台",
-      "tools": "Photoshop · Illustrator · HTML/CSS",
-      "retrospective": "如果重做一次，我會先把權限矩陣和元件狀態整理成完整的 Design System 文件，再開始畫畫面；也會先去門市觀察員工實際操作部署流程，用現場的卡點決定資訊優先級，而不是用會議室的想像。"
+      "tools": "Photoshop · Illustrator · HTML/CSS"
     },
     {
       "challenge": "知識庫最怕一件事：答案明明在裡面，人就是找不到。產品技術、開發指南、跨部門的經驗分享散在各處，分類方式各說各話，如果資訊架構沒先想清楚，搜尋做得再漂亮，人還是找不到他要的那一篇。",
@@ -219,6 +219,7 @@
         "四個入口，各走各的路：探索知識、團隊交流、實用資源、提問與解答。",
         "版面與元件保持一致，文章再多，讀起來都是同一個系統。"
       ],
+      "retrospective": "如果重做一次，我會用搜尋紀錄回頭修分類：大家搜了什麼、哪些問題找不到答案，就代表分類和標籤哪裡錯了。知識庫不是做完就結束，分類要跟著問題一起長。",
       "role": "在 HTC 期間參與 SFM Knowledge Base 的介面與資訊架構設計，處理搜尋、分類瀏覽與知識分享的體驗——讓找答案的人，和願意把經驗寫下來分享的人，用的是同一套清楚的結構。",
       "slug": "htc-knowledge-base",
       "subtitle": "SFM Knowledge Base：資訊架構、搜尋、分類與跨部門知識分享",
@@ -230,44 +231,43 @@
         "知識分享"
       ],
       "title": "HTC Knowledge Base",
-      "tools": "Photoshop · Illustrator · HTML/CSS",
-      "retrospective": "如果重做一次，我會用搜尋紀錄回頭修分類：大家搜了什麼、哪些問題找不到答案，就代表分類和標籤哪裡錯了。知識庫不是做完就結束，分類要跟著問題一起長。"
+      "tools": "Photoshop · Illustrator · HTML/CSS"
     },
     {
       "challenge": "這個專案最難的不是畫面，是範圍。會議、協作、展示、培訓，每種空間都有自己的功能和操作邏輯，但使用者進來只會問三件事：我在哪、我要找的人在哪、下一步按哪裡。功能藏在場景裡，找不到就等於不存在；畫面越沉浸，介面越難讀。沉浸感和可讀性，從第一天就在打架。",
       "cover": "/images/viverse-collaboration.jpg",
       "gallery": [
         {
-          "src": "/images/viverse-auditorium.png",
-          "caption": "演講廳與操作介面工具列（公開宣傳圖，來源：APKMirror）"
+          "caption": "演講廳與操作介面工具列（公開宣傳圖，來源：APKMirror）",
+          "src": "/images/viverse-auditorium.png"
         },
         {
-          "src": "/images/viverse-mobile.jpg",
-          "caption": "手機也能進同一個空間：跨裝置體驗（公開宣傳圖，來源：HTC VIVERSE 官方新聞）"
+          "caption": "手機也能進同一個空間：跨裝置體驗（公開宣傳圖，來源：HTC VIVERSE 官方新聞）",
+          "src": "/images/viverse-mobile.jpg"
         },
         {
-          "src": "/images/viverse-meeting-room.jpg",
-          "caption": "Meeting Room 入口與空間導航標示（公開宣傳圖，來源：HTC VIVERSE 官方新聞）"
+          "caption": "Meeting Room 入口與空間導航標示（公開宣傳圖，來源：HTC VIVERSE 官方新聞）",
+          "src": "/images/viverse-meeting-room.jpg"
         },
         {
-          "src": "/images/figma-address-cover.jpg",
-          "caption": "Address Book — SYNC｜UX Design / Wireframes / Task Breakdown。HTC SYNC 通訊錄專案的 Figma 文件封面，工作拆解與線框流程都整理在同一份檔案。"
+          "caption": "Address Book — SYNC｜UX Design / Wireframes / Task Breakdown。HTC SYNC 通訊錄專案的 Figma 文件封面，工作拆解與線框流程都整理在同一份檔案。",
+          "src": "/images/figma-address-cover.jpg"
         },
         {
-          "src": "/images/figma-address-flow.jpg",
-          "caption": "UX Flow｜從入口到面板的操作流程。Friends 面板經 Click 進入 Friend requests，流程箭頭與畫面狀態一併標示。"
+          "caption": "UX Flow｜從入口到面板的操作流程。Friends 面板經 Click 進入 Friend requests，流程箭頭與畫面狀態一併標示。",
+          "src": "/images/figma-address-flow.jpg"
         },
         {
-          "src": "/images/figma-address-basic-flow.jpg",
-          "caption": "User Flow Strips｜加好友與邀請流程。Add friend、Receive friend request 等情境拆成可交付的流程條。"
+          "caption": "User Flow Strips｜加好友與邀請流程。Add friend、Receive friend request 等情境拆成可交付的流程條。",
+          "src": "/images/figma-address-basic-flow.jpg"
         },
         {
-          "src": "/images/figma-inputs.jpg",
-          "caption": "Component States｜Variants、狀態與深色主題。Buttons、Selectors、Dropdown、Text Inputs 的完整狀態矩陣，含 light / dark。"
+          "caption": "Component States｜Variants、狀態與深色主題。Buttons、Selectors、Dropdown、Text Inputs 的完整狀態矩陣，含 light / dark。",
+          "src": "/images/figma-inputs.jpg"
         },
         {
-          "src": "/images/figma-design-language.jpg",
-          "caption": "Design Language｜Color 與 Typography Token。色彩與字體以 light / dark 雙主題整理，作為元件庫的基礎。"
+          "caption": "Design Language｜Color 與 Typography Token。色彩與字體以 light / dark 雙主題整理，作為元件庫的基礎。",
+          "src": "/images/figma-design-language.jpg"
         }
       ],
       "index": "04",
@@ -280,6 +280,7 @@
         "元件先定狀態，再定樣式。Buttons、Selectors、Dropdown、Text Inputs 的 normal、hover、press、disable 一次排完，light 和 dark 兩套主題一起交付。",
         "跟 PM、工程來回確認取捨。哪些功能值得佔空間、哪些退到面板裡，在沉浸感、可讀性和效能之間找平衡點，而不是全都要。"
       ],
+      "retrospective": "如果重做一次，我會先做導航 Prototype，戴上頭盔實測人到底在哪裡迷路，再決定地標和功能分區。空間導航要用走的驗證，不能用看的猜——這是我現在回頭看，最想補上的一步。",
       "role": "我負責 3D 場景建模與 UI 介面設計，也站在 PM 和工程師中間，把「空間的想法」翻成做得出來、也用得懂的流程。Address Book 的 User Flow、Design Language 的元件與狀態，都是我用 Figma 整理和交付的。",
       "slug": "viverse-for-business",
       "subtitle": "資訊架構、導航、跨部門協作",
@@ -291,45 +292,44 @@
         "跨部門協作"
       ],
       "title": "Viverse for Business",
-      "tools": "Unity · 3ds Max · Photoshop",
-      "retrospective": "如果重做一次，我會先做導航 Prototype，戴上頭盔實測人到底在哪裡迷路，再決定地標和功能分區。空間導航要用走的驗證，不能用看的猜——這是我現在回頭看，最想補上的一步。"
+      "tools": "Unity · 3ds Max · Photoshop"
     },
     {
       "challenge": "查爾斯從巴黎甜點學院回來，口碑在甜點愛好者之間慢慢發酵。客人是被口碑吸引來的，網站如果冷冰冰、下單又麻煩，那股熱度就散了。馬卡龍易碎又要冷藏，配送方式和時間更要講得清清楚楚。",
       "cover": "/images/macaron-cover.jpg",
       "gallery": [
         {
-          "src": "/images/macaron-wireframe.png",
           "caption": "Wireframe：首頁、商品、購物流程與會員中心，先用低保真把電商動線排清楚。",
+          "src": "/images/macaron-wireframe.png",
           "wide": true
         },
         {
-          "src": "/images/macaron-home.png",
           "caption": "首頁：主打口味與禮盒，粉色品牌氛圍先建立甜點的幸福感。",
+          "src": "/images/macaron-home.png",
           "tall": true
         },
         {
-          "src": "/images/macaron-products.png",
           "caption": "商品列表：多款口味一覽，禮盒與單品分區陳列。",
+          "src": "/images/macaron-products.png",
           "tall": true
         },
         {
-          "src": "/images/macaron-detail.png",
           "caption": "商品詳情：口味選擇、數量與加入購物車，購買決策集中在一頁。",
+          "src": "/images/macaron-detail.png",
           "tall": true
         },
         {
-          "src": "/images/macaron-cart.png",
-          "caption": "購物車：訂單摘要與結帳金額一眼確認。"
+          "caption": "購物車：訂單摘要與結帳金額一眼確認。",
+          "src": "/images/macaron-cart.png"
         },
         {
-          "src": "/images/macaron-story.png",
           "caption": "品牌故事：查爾斯在巴黎甜點學院修習的背景，建立信任感。",
+          "src": "/images/macaron-story.png",
           "tall": true
         },
         {
-          "src": "/images/macaron-flavors.png",
           "caption": "口味卡片：櫻桃白巧克力、百香果、伯爵茶等招牌口味。",
+          "src": "/images/macaron-flavors.png",
           "wide": true
         }
       ],
@@ -342,6 +342,7 @@
         "訂單完成頁不只是謝謝惠顧：放訂單編號與摘要，引導客人加入會員、追蹤訂單、看優惠。",
         "色彩系統延續品牌溫度，讓下單過程像收到甜點一樣，有點期待感。"
       ],
+      "retrospective": "如果重做一次，我會把冷藏配送的限制更早講清楚——在商品頁就讓人知道什麼時候能收到，而不是結帳才發現；也會把結帳每一步都當漏斗檢查，哪一步讓人停下來，就先改哪一步。",
       "role": "使用者體驗規劃、介面設計、前端開發、跨裝置 RWD 佈局，完整流程一手包辦；同時跟產品、行銷、開發端溝通，確保從概念到落地，設計方向不走樣。",
       "slug": "charles-macaron",
       "subtitle": "品牌識別與電商網站",
@@ -353,8 +354,7 @@
         "前端開發"
       ],
       "title": "查爾斯馬卡龍",
-      "tools": "Photoshop · Illustrator · HTML/CSS/JavaScript",
-      "retrospective": "如果重做一次，我會把冷藏配送的限制更早講清楚——在商品頁就讓人知道什麼時候能收到，而不是結帳才發現；也會把結帳每一步都當漏斗檢查，哪一步讓人停下來，就先改哪一步。"
+      "tools": "Photoshop · Illustrator · HTML/CSS/JavaScript"
     },
     {
       "challenge": "《荷魯斯球》是兩人一組的 VR 即時對戰，搶球、投擲、閃避，節奏很快；《恐龍紀元 XR》是 360 度環景的白堊紀探索，臨場感是賣點。平面 UI 一浮在眼前，世界立刻出戲；資訊給太多，人會暈、會看不懂；裝置效能有限，多人對戰還不能掉幀。",
@@ -365,18 +365,18 @@
           "src": "/images/dino-cover.jpg"
         },
         {
-          "src": "/images/xr-dino-sky.jpg",
           "caption": "恐龍紀元 XR：翼龍飛越火山峽谷的環景場景。",
+          "src": "/images/xr-dino-sky.jpg",
           "wide": true
         },
         {
-          "src": "/images/xr-dino-sea.jpg",
           "caption": "恐龍紀元 XR：海底蛇頸龍，環境式 UI 不破壞臨場感。",
+          "src": "/images/xr-dino-sea.jpg",
           "wide": true
         },
         {
-          "src": "/images/xr-venue.jpg",
           "caption": "現場體驗：玩家戴上頭顯進入沉浸式場景。",
+          "src": "/images/xr-venue.jpg",
           "wide": true
         }
       ],
@@ -390,6 +390,7 @@
         "調整 UI 的距離、大小與對比，在頭戴裝置上實測可讀性，不靠螢幕猜。",
         "模型結構與 UI 動畫配合效能優化，流暢優先於炫技。"
       ],
+      "retrospective": "如果重做一次，我會把 HUD 的距離、大小、對比做成可讀性測試矩陣，在頭戴裝置上逐項實測，整理成規格；下一個專案不用再從感覺開始猜。",
       "role": "荷魯斯球負責 3D 物件建模、VR 操作介面的視覺設計與 UI 動畫；恐龍紀元負責環境式 UI，把介面做進場景裡，讓功能自然融入世界觀，而不是浮在畫面上的選單。",
       "slug": "xr-interaction",
       "subtitle": "複雜資訊怎麼變好懂：HUD 層級與圖標可讀性",
@@ -401,26 +402,25 @@
         "效能取捨"
       ],
       "title": "荷魯斯球 × 恐龍紀元 XR",
-      "tools": "Unity · 3ds Max · Photoshop",
-      "retrospective": "如果重做一次，我會把 HUD 的距離、大小、對比做成可讀性測試矩陣，在頭戴裝置上逐項實測，整理成規格；下一個專案不用再從感覺開始猜。"
+      "tools": "Unity · 3ds Max · Photoshop"
     },
     {
       "challenge": "時間型提醒的問題是時機不對：提醒響的時候人不在現場，到了現場又忘了。地點型提醒要解決信任感（選的地點到底對不對）、打擾感（不要一直定位耗電）和收尾（做完了要能確認、然後停止追蹤）。",
       "cover": "/images/todo-cover.png",
       "gallery": [
         {
-          "src": "/images/todo-home.png",
           "caption": "原型畫面示意：首頁只有搜尋框和全螢幕地圖，待辦以編號標籤綁在地點上，自己的位置和距離同時看得見。地點為示意。",
+          "src": "/images/todo-home.png",
           "wide": true
         },
         {
-          "src": "/images/todo-editor.png",
           "caption": "原型畫面示意：點地圖後編輯窗升起，圖釘保持可見，拖桿可以把編輯窗滑下來用完整地圖。地點為示意。",
+          "src": "/images/todo-editor.png",
           "wide": true
         },
         {
-          "src": "/images/todo-notification.png",
           "caption": "原型畫面示意：到達通知有「確認完成」和「等一下」，確認後停止監看並釋放定位。",
+          "src": "/images/todo-notification.png",
           "wide": true
         }
       ],
@@ -434,6 +434,7 @@
         "到達通知要能收尾：通知上有「確認完成」和「等一下」，確認後停止監看並釋放定位，不再耗電；全部完成後監看通知一起消失。",
         "定位頻率依距離調整：離目標遠就少定位，接近邊界才加密，省電優先。"
       ],
+      "retrospective": "下一步是實機走一趟，驗證到達通知有沒有準時跳、確認完成後定位有沒有真的釋放、拖桿滑起來順不順。原型做得出來不算數，要在真的路上、真的口袋裡成立，才算這個產品成立。",
       "role": "概念、產品定義與介面設計都是我。首頁只留搜尋框和全螢幕地圖，其他資訊全部拿掉；點地圖選位置，因為看得到地點和自己的相對位置才敢信任，就像叫計程車看得到車在哪。",
       "slug": "todo-notifier",
       "subtitle": "待辦綁地點，不綁時間",
@@ -445,37 +446,80 @@
         "通知設計"
       ],
       "title": "代辦事項通知器",
-      "tools": "Android 原型 · 地圖與地理圍欄",
-      "retrospective": "下一步是實機走一趟，驗證到達通知有沒有準時跳、確認完成後定位有沒有真的釋放、拖桿滑起來順不順。原型做得出來不算數，要在真的路上、真的口袋裡成立，才算這個產品成立。"
+      "tools": "Android 原型 · 地圖與地理圍欄"
     },
     {
-      "challenge": "一個人要同時當企劃、設計、美術，還要自己跟程式邏輯對接。沒人給需求，也沒人幫你收尾——做不做得下去，全靠自己把範圍切小、每天往前推。",
-      "cover": "",
-      "gallery": [],
+      "challenge": "微型文明住在墜毀世代船的殘骸裡，以為自己住在地底。巨人遺物、微型建築、原生生態三層要同時成立，比例一錯，微縮感就消失。玩法上沒有戰鬥，玩家靠觀察生態習性解謎，關卡要讓人看得懂「要玩什麼」。",
+      "cover": "/images/beyond-cover.jpg",
+      "gallery": [
+        {
+          "caption": "艾莉家場景概念圖（目前採用構圖）",
+          "src": "/images/beyond-cover.jpg"
+        },
+        {
+          "caption": "老鼠穀倉關卡概念圖：以食物引開老鼠而非戰鬥",
+          "src": "/images/beyond-rat-granary.jpg"
+        },
+        {
+          "caption": "眠菇雙平台 Graybox 規格圖",
+          "src": "/images/beyond-graybox.jpg"
+        },
+        {
+          "caption": "Unity 場景編輯畫面（Room01_Hearth）：關卡佈局、燈光與物件配置",
+          "src": "/images/beyond-unity-editor.jpg"
+        },
+        {
+          "caption": "艾莉起床場景：拼布被、照明菇、圓形船殼艙口，Unity 即時畫面",
+          "src": "/images/beyond-ellie-wake.jpg"
+        }
+      ],
       "index": "08",
       "label": "自發專案 · 獨立開發",
-      "lesson": "這段時間最大的收穫，是把「想做」變成每天真的往前推一點。一個人做產品，逼你把過去在團隊裡分工的事，全部自己想通一遍。",
-      "outcome": "開發進行中，還沒上市，我也不假裝它上市了。",
+      "lesson": "一個人做產品，逼你把團隊分工的事全部自己想通。",
+      "outcome": "開發進行中，未上市。Room01_Hearth 場景已在 Unity 搭建，艾莉家、木橋、水道與父親工作區成形。",
       "process": [
-        "先做可玩的原型驗證玩法，成立了再補畫面，不先把美術做滿。",
-        "HUD 與介面沿用做系統產品的元件思維：狀態、層級、回饋先定義好。",
-        "用 AI 工具加速原型迭代，想法當天就能摸到、就能改。"
+        "先決定玩法和解謎元素，再用場景搭配換 skin。核心機制「眠菇」：踩下感應瓣，連動的菌蓋張開成平台。",
+        "Graybox 先驗證高度與路線：雙平台 A 高 1.6H、B 低 0.25H、出口 2.4H，解法是箱1壓A、B升起、箱2墊腳，數字先算清楚才做畫面。",
+        "Room1 開場：艾莉起床，木橋旁發現父親工具箱，照橋下發現父親坐船離開，沒船就走維修孔——拿把手零件、裝上掀開、爬維修孔道。一次只能拿一樣東西。",
+        "設定文件以 CONFIRMED／PROPOSED／TBD 標記定案與未定案，一個人做也要管版本。"
       ],
-      "role": "全部。遊戲概念、User Flow、UI/HUD、原型製作，也持續做 AI APP 原型，把新工具用在真的東西上，而不是只看教學。",
+      "retrospective": "下一步把 Room1 流程在 Unity 裡完整跑一遍 Play 驗證。",
+      "role": "全部自己來：遊戲概念、世界觀設定、關卡設計、UI/HUD、Unity 場景佈局與燈光。場景使用素材包模型與貼圖，不宣稱全部手作；概念圖為設計探索用。",
       "slug": "yixi-independent",
-      "subtitle": "概念到原型，自己來 — 1 HP，還沒結束",
-      "summary": "一息工作室是我待業期間自己取的名字，沒有營業、沒有團隊。遊戲從概念到原型，一個人來。",
+      "subtitle": "2.5D 橫向捲軸生態解謎冒險 — 1 HP，還沒結束",
+      "summary": "一息工作室是我待業期間自己取的名字，沒有營業、沒有團隊。《BEYOND 彼方》是約 5 公分的艾莉尋找失蹤父親的 2.5D 橫向捲軸劇情／生態解謎冒險，一個人從概念、世界觀、關卡設計做到 Unity 原型。",
       "tags": [
-        "自發專案",
         "獨立遊戲開發",
-        "遊戲 UI / HUD",
-        "AI APP 原型"
+        "關卡設計",
+        "世界觀設定",
+        "Unity"
       ],
-      "title": "一息工作室獨立開發",
-      "tools": "Unity · Figma · HTML/CSS/JavaScript",
-      "retrospective": "這案子還在進行，回顧是每週的事：範圍切得夠不夠小、原型驗證了什麼、哪些功能該砍。一個人做產品，最重要的重製是把自己的計畫拿回來改。"
+      "title": "一息工作室獨立開發《BEYOND 彼方》",
+      "tools": "Unity · Figma"
     }
   ],
+  "retrospective": {
+    "body": "我欣賞一種工作方式：專案做完之後，把它拿回來重新研究——當時受限於什麼、哪些取捨是被迫的、現在的做法和工具變了什麼——然後用現在的能力重製一次，誠實標明這是回顧重製，不是當時的版本。GO SEAT 就是這樣來的：自己出題，把一條交易流程從頭重練一遍。每個案例最後，我也都寫下如果重做一次會改什麼。",
+    "statement": "專案結束，不代表設計結束。",
+    "steps": [
+      {
+        "body": "先分清楚：當時的限制是什麼，哪些決定是被時間、規格或效能逼的，哪些是我自己的判斷失誤。",
+        "title": "拿回來回顧"
+      },
+      {
+        "body": "看現在的使用者期待、平台規範和工具。幾年前合理的做法，今天可能已經不合理。",
+        "title": "重新研究"
+      },
+      {
+        "body": "不重做整個產品，只重做最關鍵的流程或元件，並誠實標明這是回顧重製，不假裝當時就做到。",
+        "title": "重製關鍵部分"
+      },
+      {
+        "body": "重製不是畫漂亮圖。做成可點的原型、實測一次，才知道改得對不對。",
+        "title": "做成原型驗證"
+      }
+    ]
+  },
   "services": [
     {
       "body": "從資訊架構、User Flow、Wireframe 到高保真介面。步驟多、狀態多的產品，先把流程拆開，再決定每個畫面要放什麼。",
@@ -570,38 +614,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "Figma",
-      "category": "UI / UX",
-      "use": "User Flow、Wireframe、Prototype、Design Token 與元件庫"
-    },
-    {
-      "name": "Photoshop",
-      "category": "Visual",
-      "use": "介面視覺、圖像素材與畫面合成"
-    },
-    {
-      "name": "Illustrator",
-      "category": "Visual / Brand",
-      "use": "品牌識別、圖標與向量素材"
-    },
-    {
-      "name": "Unity",
-      "category": "XR / Game",
-      "use": "XR 與遊戲原型、HUD 與空間介面實測"
-    },
-    {
-      "name": "3ds Max",
-      "category": "3D",
-      "use": "3D 場景與物件建模、3D GUI 協作"
-    },
-    {
-      "name": "HTML / CSS / JS",
-      "category": "Frontend",
-      "use": "切版、響應式佈局與前端交付溝通"
-    }
-  ],
   "stats": [
     {
       "label": "年 UI/UX 與產品介面設計",
@@ -620,26 +632,36 @@
       "value": "0 → 1"
     }
   ],
-  "retrospective": {
-    "statement": "專案結束，不代表設計結束。",
-    "body": "我欣賞一種工作方式：專案做完之後，把它拿回來重新研究——當時受限於什麼、哪些取捨是被迫的、現在的做法和工具變了什麼——然後用現在的能力重製一次，誠實標明這是回顧重製，不是當時的版本。GO SEAT 就是這樣來的：自己出題，把一條交易流程從頭重練一遍。每個案例最後，我也都寫下如果重做一次會改什麼。",
-    "steps": [
-      {
-        "title": "拿回來回顧",
-        "body": "先分清楚：當時的限制是什麼，哪些決定是被時間、規格或效能逼的，哪些是我自己的判斷失誤。"
-      },
-      {
-        "title": "重新研究",
-        "body": "看現在的使用者期待、平台規範和工具。幾年前合理的做法，今天可能已經不合理。"
-      },
-      {
-        "title": "重製關鍵部分",
-        "body": "不重做整個產品，只重做最關鍵的流程或元件，並誠實標明這是回顧重製，不假裝當時就做到。"
-      },
-      {
-        "title": "做成原型驗證",
-        "body": "重製不是畫漂亮圖。做成可點的原型、實測一次，才知道改得對不對。"
-      }
-    ]
-  }
+  "tools": [
+    {
+      "category": "UI / UX",
+      "name": "Figma",
+      "use": "User Flow、Wireframe、Prototype、Design Token 與元件庫"
+    },
+    {
+      "category": "Visual",
+      "name": "Photoshop",
+      "use": "介面視覺、圖像素材與畫面合成"
+    },
+    {
+      "category": "Visual / Brand",
+      "name": "Illustrator",
+      "use": "品牌識別、圖標與向量素材"
+    },
+    {
+      "category": "XR / Game",
+      "name": "Unity",
+      "use": "XR 與遊戲原型、HUD 與空間介面實測"
+    },
+    {
+      "category": "3D",
+      "name": "3ds Max",
+      "use": "3D 場景與物件建模、3D GUI 協作"
+    },
+    {
+      "category": "Frontend",
+      "name": "HTML / CSS / JS",
+      "use": "切版、響應式佈局與前端交付溝通"
+    }
+  ]
 }
