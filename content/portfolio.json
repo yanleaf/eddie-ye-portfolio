@@ -450,8 +450,12 @@
     },
     {
       "challenge": "微型文明住在墜毀世代船的殘骸裡，以為自己住在地底。巨人遺物、微型建築、原生生態三層要同時成立，比例一錯，微縮感就消失。玩法上沒有戰鬥，玩家靠觀察生態習性解謎，關卡要讓人看得懂「要玩什麼」。",
-      "cover": "/images/beyond-cover.jpg",
+      "cover": "/images/beyond-cover-room1.jpg",
       "gallery": [
+        {
+          "src": "/images/beyond-cover-room1.jpg",
+          "caption": "Room1 艾莉家 Unity 實際場景：巨人抽屜櫃、木橋與父親工作區"
+        },
         {
           "caption": "艾莉家場景概念圖（目前採用構圖）",
           "src": "/images/beyond-cover.jpg"
